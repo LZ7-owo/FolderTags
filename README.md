@@ -1,3 +1,7 @@
+<p align="center">
+  <b>简体中文</b> | <a href="./README.en.md">English</a>
+</p>
+
 # 🏷️ FolderTags — 给 Windows 资源管理器加上「文件夹标签」
 
 > 一个文件夹只能放在一个地方，但它可以同时属于好几个分类。
